@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel de Estoque</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Menu</h2>
+      <ul>
+        <li>Painel Principal</li>
+        <li>Gerenciar Produtos</li>
+        <li>Gerenciar Relatórios</li>
+        <li>Alertas de Estoque</li>
+        <li>Configurações</li>
+        <li>Sair</li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <section class="dashboard">
+        <h1>Painel Principal</h1>
+        <div class="stats">
+          <div class="card">Estoque Total: <strong>1250 itens</strong></div>
+          <div class="card">Itens com Baixo Estoque: <strong>45 itens</strong></div>
+          <div class="card">Produtos Próximos do Vencimento: <strong>13 itens</strong></div>
+        </div>
+      </section>
+
+      <section class="alerts">
+        <h2>Alertas Recentes</h2>
+        <ul>
+          <li>Produto: Creme Facial | Categoria: Cosméticos | Quantidade: 2</li>
+          <li>Produto: Sabonete | Categoria: Higiene | Quantidade: 1</li>
+        </ul>
+      </section>
+
+      <section class="form-section">
+        <h2>Adicionar Novo Produto</h2>
+        <form>
+          <label>Nome do Produto:</label>
+          <input type="text" placeholder="Ex: Creme Facial" />
+
+          <label>Categoria:</label>
+          <input type="text" placeholder="Ex: Cosméticos" />
+
+          <label>Quantidade:</label>
+          <input type="number" placeholder="Ex: 20" />
+
+          <label>Data de Validade:</label>
+          <input type="date" />
+
+          <button type="submit">Adicionar</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
